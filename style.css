@@ -1,0 +1,173 @@
+/* Estilos generales para toda la página */
+body {
+    font-family: Arial, sans-serif;
+    /* Tipografía base del sitio (similar a Open Sans/Roboto si no están cargadas) */
+
+    background-color: #F5F5F5;
+    /* Fondo gris claro, según la guía de paleta (fondo de secciones alternas) [file:2] */
+
+    color: #333333;
+    /* Color principal del texto (gris oscuro) */
+
+    margin: 0;
+    padding: 0;
+    /* Quita márgenes y padding por defecto del body */
+}
+
+/* Contenedor principal del formulario (la “tarjeta” blanca) */
+.form-container {
+    max-width: 600px;
+    /* Ancho máximo de la tarjeta (se adapta en pantallas más pequeñas) */
+
+    margin: 40px auto;
+    /* 40px de espacio arriba/abajo y centrado horizontalmente (auto) */
+
+    background-color: #FFFFFF;
+    /* Fondo blanco para resaltar sobre el gris */
+
+    padding: 24px 32px;
+    /* Espacio interno alrededor del contenido */
+
+    border-radius: 8px;
+    /* Esquinas redondeadas */
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    /* Sombra suave para dar efecto de “tarjeta elevada” */
+}
+
+/* Título principal */
+h2 {
+    color: #0066CC;
+    /* Azul corporativo Tecno Ayuda Local (color primario para encabezados y botones) [file:2][file:7] */
+
+    margin-top: 0;
+    /* Quita margen superior para que no se separe del borde de la tarjeta */
+}
+
+/* Párrafos generales */
+p {
+    margin-bottom: 16px;
+    /* Espacio debajo de cada párrafo */
+}
+
+/* Agrupación de campos (fieldset) */
+fieldset {
+    border: 1px solid #DDDDDD;
+    /* Borde gris claro alrededor del grupo */
+
+    border-radius: 6px;
+    /* Esquinas ligeramente redondeadas */
+
+    padding: 16px 20px;
+    /* Espacio interno */
+
+    margin-bottom: 16px;
+    /* Separación entre grupos */
+}
+
+/* Título del fieldset */
+legend {
+    font-weight: bold;
+    /* Texto en negrita */
+
+    color: #0066CC;
+    /* Azul corporativo para seguir la identidad visual */
+}
+
+/* Etiquetas de los campos */
+label {
+    display: block;
+    /* Cada label ocupa toda la línea, queda uno debajo del otro */
+
+    margin-top: 8px;
+    margin-bottom: 4px;
+    /* Espacios antes y después del texto de la etiqueta */
+
+    font-size: 14px;
+    /* Tamaño de letra de las etiquetas */
+}
+
+/* Campos de texto, correo, teléfono, select y textarea */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    /* Ocupan todo el ancho disponible del contenedor */
+
+    padding: 8px 10px;
+    /* Espacio interno dentro del campo */
+
+    border: 1px solid #CCCCCC;
+    /* Borde gris claro */
+
+    border-radius: 4px;
+    /* Esquinas redondeadas en los campos */
+
+    font-size: 14px;
+    /* Tamaño de letra del contenido del campo */
+
+    box-sizing: border-box;
+    /* Incluye el padding y el borde dentro del ancho total (evita que se desborde) */
+}
+
+/* Radio buttons */
+input[type="radio"] {
+    margin-right: 4px;
+    /* Pequeño espacio a la derecha del círculo del radio */
+}
+
+/* Contenedor de radios para alinearlos horizontalmente */
+.radio-group label {
+    display: inline-block;
+    /* Hace que los labels se muestren uno al lado del otro */
+
+    margin-right: 16px;
+    /* Espacio entre cada opción de radio */
+}
+
+/* Botón principal de envío */
+button[type="submit"] {
+    background-color: #0066CC;
+    /* Color de fondo azul corporativo (CTA) [file:2][file:7] */
+
+    color: #FFFFFF;
+    /* Texto blanco sobre el botón */
+
+    border: none;
+    /* Sin borde visible */
+
+    padding: 10px 20px;
+    /* Tamaño del botón (alto y ancho) */
+
+    border-radius: 4px;
+    /* Esquinas redondeadas */
+
+    cursor: pointer;
+    /* Cambia el cursor a “mano” cuando se pasa por encima */
+
+    font-weight: 500;
+    /* Peso medio de la tipografía (más gruesa que el texto normal) */
+
+    font-size: 15px;
+    /* Tamaño de letra del botón */
+
+    text-transform: uppercase;
+    /* Convierte el texto del botón a mayúsculas (estilo CTA) */
+
+    box-shadow: 0 2px 8px rgba(0, 102, 204, 0.2);
+    /* Sombra debajo del botón, usando el azul con poca opacidad */
+}
+
+/* Estilo del botón cuando el usuario pasa el mouse encima */
+button[type="submit"]:hover {
+    background-color: #0052A3;
+    /* Azul un poco más oscuro para dar sensación de interacción */
+}
+
+/* Texto pequeño (small) */
+small {
+    color: #666666;
+    /* Gris medio para textos secundarios o aclaraciones */
+}
